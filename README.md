@@ -1,14 +1,14 @@
 # Lakshmi Sagar Seshadri
 
-### AI/ML Engineer | Researcher | Developer
+### AI Engineer
 
-I build machine learning systems, LLM applications, backend services, and developer-focused software. My work focuses on turning research ideas into reliable, testable implementations.
+I build machine learning systems and LLM applications. What I care about is whether the numbers hold up: held-out tests, scores I can reproduce, and results that say what they actually measured.
 
 ```text
 lakshmi@sagar:~$ whoami
 Lakshmi Sagar Seshadri
 
-Focus      : AI/ML, LLMs, RAG, Graph AI, Backend Systems
+Focus      : AI/ML, LLMs, retrieval and evaluation, graph reasoning
 Engineering: Python, TypeScript, Java, C, C#
 Stack      : PyTorch, TensorFlow, FastAPI, ASP.NET Core, React, Angular
 Data       : PostgreSQL, pgvector, Supabase, SQL Server
@@ -69,16 +69,12 @@ Infra      : Linux, Docker, Git, GitHub Actions, Vercel
 
 | Project | Description | Stack |
 |---|---|---|
-| **SAGE** | Knowledge-graph reasoning system for temporal relationships, suppression semantics, provenance, and controlled analytical question answering. | Python, NLP, Knowledge Graphs |
-| **DNS Sentinel** | Real-time DNS tunneling detection platform using behavioral features and an ML ensemble for detecting covert DNS activity. | Python, FastAPI, XGBoost, Random Forest, PostgreSQL |
-| **Research Assistant** | Full-stack research workflow covering literature search, summarization, citation management, gap detection, and review generation. | Python, FastAPI, React, TypeScript |
-| **Mood Journal** | Full-stack application for daily mood logging, emotional pattern tracking, history, and analytics. | Angular, ASP.NET Core, SQL |
-| **CropGuard** | Crop health platform for disease detection, condition monitoring, analytics, and farmer-focused recommendations. | React, Node.js, Express, MongoDB |
-| **SoilTwin** | Digital-twin platform for soil analysis combining web interfaces, analytics, data processing, and machine learning. | Next.js, TypeScript, Python |
-| **LFAN** | Lightweight feature-attention network for efficient ×4 single-image super-resolution on DIV2K. | Python, Deep Learning, Computer Vision |
-| **AssumptionX** | AI-powered application for identifying and challenging hidden assumptions in ideas, plans, and decisions. | TypeScript, Next.js, React, Tailwind CSS |
-| **RagaAI Catalyst** | LLM project platform covering dataset management, evaluation, tracing, prompt management, synthetic data generation, and guardrails. | Python, LLMs, Evaluation, Tracing |
----
+| **SAGE** | Supersession-aware graph reasoning over data that changes: it tracks which fact replaces which, keeps provenance, and answers analytical questions through a staged NLP to graph-query pipeline. | Python, NLP, Neo4j, Cypher, FastAPI |
+| **Geospatial NL to query plans** | A LoRA-tuned Qwen2.5-1.5B that turns an English question about a spatial database into a JSON query plan, compiled to PostGIS-style SQL. Correctness is scored operation by operation on a held-out benchmark, with a contamination check. | Python, LoRA, Qwen, PostGIS, SQLite |
+| **DNS Sentinel** | Real-time DNS tunneling and exfiltration detection. Query-entropy and flow features scored by an XGBoost and Random Forest ensemble, with SHAP explanations, a FastAPI backend and a React dashboard. | Python, FastAPI, XGBoost, PostgreSQL, React |
+| **LFAN** | Lightweight feature-attention network for ×4 single-image super-resolution, built under competition compute limits. | PyTorch, Computer Vision |
+| **Research Assistant** | Research workflow covering literature search, summarization, citation management and gap detection. | Python, FastAPI, React, TypeScript |
+| **AssumptionX** | Web app that challenges an idea from four angles before you commit to it. | Next.js, TypeScript, Tailwind CSS |
 
 ## Research Interests
 
@@ -94,9 +90,9 @@ Infra      : Linux, Docker, Git, GitHub Actions, Vercel
 ## Current Focus
 
 ```text
-[ BUILDING ] Reliable AI and LLM systems
+[ BUILDING ] SAGE: supersession-aware graph reasoning
+[ BUILDING ] Geospatial natural language to query plans, scored per operation
 [ BUILDING ] Retrieval and verification pipelines
-[ BUILDING ] Graph reasoning systems
 [ RESEARCH ] Model evaluation and reliability
 [ LEARNING  ] Deep learning architectures and attention-based models
 ```

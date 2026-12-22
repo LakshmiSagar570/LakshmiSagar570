@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Lakshmi Sagar Seshadri</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&pause=1000&color=E6EDF3&center=true&vCenter=true&repeat=false&width=700&height=65&lines=Lakshmi+Sagar+Seshadri" alt="Lakshmi Sagar Seshadri" />
+  <h3>AI Engineer</h3>
 </div>
-
 I build machine learning systems and LLM applications. What I care about is whether the numbers hold up: held-out tests, scores I can reproduce, and results that say what they actually measured.
 
 ```text

@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Lakshmi Sagar Seshadri</h1>
-  <h3>AI Engineer</h3>
 </div>
 
 I build machine learning systems and LLM applications. What I care about is whether the numbers hold up: held-out tests, scores I can reproduce, and results that say what they actually measured.
